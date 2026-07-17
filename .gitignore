@@ -1,0 +1,29 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Artefactos del modelo (se generan localmente o se entrenan en el deploy)
+models/*.joblib
+models/*.pkl
+models/*.txt
+!models/.gitkeep
+
+# Dataset generado (opcional: se recrea con generar_dataset.py)
+# Descomentar si no querés versionar el CSV
+# data/autos.csv
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
