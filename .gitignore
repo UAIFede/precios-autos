@@ -23,6 +23,9 @@ models/*.txt
 # Streamlit
 .streamlit/secrets.toml
 
+# Material de apoyo personal (no es parte del entregable)
+Guion_Video_TP_Predictor_Autos.pdf
+
 # Editor / OS
 .vscode/
 .DS_Store

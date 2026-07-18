@@ -87,12 +87,20 @@ La app abre en `http://localhost:8501`. Al arrancar carga automáticamente
 
 ## Deploy
 
-**URL:** _completar con el link de Streamlit Community Cloud_
+**URL:** [precios-autos-uai.streamlit.app](https://precios-autos-uai.streamlit.app/)
 
-Pasos:
+Deployado en Streamlit Community Cloud, conectado a este repo (rama
+`main`, archivo principal `app.py`).
+
+> El modelo no viene pre-entrenado (`models/*.joblib` está en
+> `.gitignore`): al entrar por primera vez hay que ir a "Paso 3 ·
+> Entrenamiento" y tocar "Entrenar y comparar" antes de usar "Paso 4 ·
+> Tasá tu auto".
+
+Para reproducir el deploy:
 
 1. Subir el repo a GitHub (público).
-2. En [share.streamlit.io](https://share.streamlit.io), apuntar a `app.py`.
-3. Si el entrenamiento tarda o se queda sin memoria en el free tier, bajar
-   `max_iter` desde la pestaña "Entrenamiento", o entrenar localmente y
-   commitear `models/tasador.joblib` (pesa ~150 KB).
+2. En [share.streamlit.io](https://share.streamlit.io), crear una app
+   apuntando a este repo, rama `main`, archivo principal `app.py`.
+3. Si el entrenamiento tarda o se queda sin memoria en el free tier,
+   bajar `max_iter` desde la pestaña "Entrenamiento".
